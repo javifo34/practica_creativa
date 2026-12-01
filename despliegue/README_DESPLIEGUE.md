@@ -32,7 +32,7 @@ Desde Windows, el navegador abre `http://localhost:5001/...` aunque Flask corra 
 ## A. La víspera (con internet, una sola vez)
 
 ```bash
-git clone -b claude/project-thread-9me779 https://github.com/javifo34/practica_creativa.git
+git clone https://github.com/javifo34/practica_creativa.git   # si el PR aún no está fusionado: añade -b claude/project-thread-9me779
 cd practica_creativa
 
 bash despliegue/00_instalar.sh            # Java 17, Spark 4.1.1, Kafka 4.2.0, sbt y venv en ~/bdfi-tools (sin sudo)
